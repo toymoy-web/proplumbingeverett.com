@@ -41,6 +41,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -132,7 +141,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>We diagnose the actual blockage location and cause before recommending a fix, rather than defaulting to the same snake-and-go approach on every call. Since a recurring clog in the same spot usually means the real problem is further down the line than a basic snake can reach. If the issue turns out to be isolated to the toilet's own trapway rather than the main line, see our <a href="/toilet-repair-installation/">toilet repair</a> page for that specific fix.</p>
 </section>
 <section class="block">
-<div class="section-head"><span class="label">Local Cause</span><h2>Root Intrusion and Everett's Older Drain Lines</h2></div>
+<div class="section-head"><span class="label">Local Cause</span>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">More than one drain slowing down?</strong><p class="body-dispatch-text">Tell us which fixtures are affected and whether water is backing up now.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<h2>Root Intrusion and Everett's Older Drain Lines</h2></div>
 <p>Everett's older neighborhoods, particularly around downtown and the established blocks near Grand Avenue and Rucker Hill, were built with narrower-diameter clay drain and sewer lines that predate modern PVC standards. Mature street trees planted decades ago have had plenty of time to find the joints in that clay pipe, and root intrusion is one of the most common reasons a drain that seemed fine for years suddenly starts backing up repeatedly.</p>
 <p>Grease buildup is the other major local pattern, especially in kitchen lines feeding into the same narrower pipe, since grease that would move through a modern 4-inch PVC line without issue can accumulate and harden inside an older, smaller-diameter clay or cast-iron drain.</p>
 <p>Fixture age compounds both problems. Older cast-iron drain stacks develop internal rust scale over decades, and that rough interior surface gives grease and debris something to cling to that a smooth PVC interior wouldn't. A line that's been slowly narrowing from scale buildup for years can go from slow-draining to fully blocked after one heavy-use event, like a holiday gathering or extended house guests.</p>

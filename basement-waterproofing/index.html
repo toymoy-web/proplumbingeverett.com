@@ -35,6 +35,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -126,7 +135,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>Everett Pro Plumbing treats basement waterproofing as a diagnosis problem first and a sealing job second. A basement that floods from a failed foundation drain needs a different fix than one flooding because of a cracked wall or an overwhelmed sump pump, and treating the wrong cause wastes money without solving the underlying issue.</p>
 </section>
 <section class="block">
-<div class="section-head"><span class="label">Local Cause</span><h2>Why Everett's Rainy Season Floods Older Basements</h2></div>
+<div class="section-head"><span class="label">Local Cause</span>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<h2>Why Everett's Rainy Season Floods Older Basements</h2></div>
 <p>Everett sees roughly seven months of elevated rainfall between October and April, and that rain raises the water table under homes across older neighborhoods faster than aging drainage systems can handle it. Angi's own advisory research on this city confirms the pattern directly: completing plumbing and drainage upgrades before the rainy season measurably reduces basement and crawlspace flood risk for Everett homeowners.</p>
 <p>Homes built before 1970, common around downtown, Bayside, and Riverside, were built with foundation drainage standards that predate current code, and many still rely on the original perimeter drain tile from construction. That tile silts up or collapses over 50-plus years, and once it stops moving water away from the foundation, hydrostatic pressure pushes it straight through basement walls and floor joints instead.</p>
 <p>The soil composition around much of Everett compounds the problem. Glacial till and clay-heavy soil, common across Snohomish County, drain more slowly than sandy or loamy soil, which means water sits against a foundation wall longer after a storm instead of percolating away. That extended contact time is exactly what pushes water through hairline cracks and cold joints that would stay dry in a faster-draining soil type.</p>

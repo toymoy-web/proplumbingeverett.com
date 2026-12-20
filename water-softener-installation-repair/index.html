@@ -41,6 +41,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -131,7 +140,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>A softener that's stopped regenerating properly, or one that's simply reached the end of its resin bed's usable life, will let hard water pass through untreated even though the unit still appears to be running.</p>
 </section>
 <section class="block">
-<div class="section-head"><span class="label">Local Cause</span><h2>Is Hard Water Even a Problem in Everett?</h2></div>
+<div class="section-head"><span class="label">Local Cause</span>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<h2>Is Hard Water Even a Problem in Everett?</h2></div>
 <p>The City of Everett's own 2025 water-quality summary reports total hardness of roughly 10 to 16 ppm, averaging about 12.5 ppm, which is soft. Everett's Spada Lake supply also feeds most of the water systems in Snohomish County, so homes on city or district water across our service area generally see soft water as well.</p>
 <p>Hard water shows up mainly on private wells and groundwater-fed supplies, which is where a softener actually pays off. Over years of use, hard water does leave mineral scale inside <a href="/water-heater-repair/">water heaters</a>, faucets, and appliances, so a home that already has a softener and is losing its salt, resin, or control valve is the other common reason for a call.</p>
 <p>A softener's resin bed has a finite service life, typically 10-15 years depending on water hardness and household usage, after which regeneration becomes less effective even if the control valve is still functioning correctly. We install systems certified to NSF/ANSI 44, the standard drinking water treatment industry benchmark for ion exchange water softeners.</p>
