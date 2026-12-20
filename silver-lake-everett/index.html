@@ -33,6 +33,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -100,7 +114,7 @@
 </header>
 <main id="main">
 <div class="wrap breadcrumb"><a href="/">Home</a> › <a href="/service-area/">Service Area</a> › Silver Lake, Everett</div>
-<section class="section section-tight">
+<section class="section section-tight" data-dispatch-join="end">
 <div class="wrap">
 <span class="label">Everett Neighborhoods</span>
 <h1>Plumber in Silver Lake, Everett WA</h1>
@@ -108,11 +122,11 @@
 <p><a class="btn" href="tel:+14258450257">Call (425) 845-0257</a></p>
 </div>
 </section>
-<section class="sec">
+<section class="sec" data-dispatch-join="start">
 <div class="wrap twocol">
 <article>
 <section class="block">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
 <h2>About the Silver Lake area</h2>
 <p>The City of Everett lists Silver Lake as one of its neighborhoods in the south part of the city. <a href="https://www.heraldnet.com/news/learn-about-the-history-of-everetts-silver-lake" rel="noopener" target="_blank">The Daily Herald</a> reports that before homes surrounded the lake it was a secluded place where people camped, and that the Silver Lake Activity Center sits at 11525 19th Avenue SE.</p>
 <p>The newspaper does not give a founding date or boundaries. Because the city limit wraps around parts of the lake and some surrounding land is outside it, we always confirm your address when you call.</p>

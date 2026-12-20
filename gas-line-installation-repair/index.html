@@ -50,6 +50,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -141,8 +155,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>If you smell gas anywhere near a line, appliance connection, or meter, that's not a diagnostic question for us to answer by phone. Leave the house immediately and call from outside before calling us or the gas utility.</p>
 </section>
 <section class="block">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
 <div class="section-head"><span class="label">Local Cause</span>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Planning gas-line work?</strong><p class="body-dispatch-text">Tell us whether this is a new connection, relocation or other planned work.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+
 <h2>Gas Line Age and Permitting in Older Everett Homes</h2></div>
 <p>Homes built before current code standards sometimes have gas lines installed without permits for later appliance additions, like a gas range swapped in without inspection, or an outdoor fire feature added without proper line sizing. We check for and correct these gaps as part of any new gas line work.</p>
 <p>Older black iron gas pipe can also develop corrosion at threaded joints over many decades, which is a real safety consideration distinct from the newer flexible gas connector lines used in modern installations.</p>

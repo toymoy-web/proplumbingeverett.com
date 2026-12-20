@@ -50,6 +50,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -141,8 +155,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>We diagnose the actual failure point before recommending a fix, and we'll tell you honestly when a repair isn't worth it on an aging unit rather than patching something that's going to fail again within a year.</p>
 </section>
 <section class="block">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has the hot water stopped?</strong><p class="body-dispatch-text">Tell us if the heater leaks, gives an error or only runs cold at certain taps.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
 <div class="section-head"><span class="label">Local Cause</span>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has the hot water stopped?</strong><p class="body-dispatch-text">Tell us if the heater leaks, gives an error or only runs cold at certain taps.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+
 <h2>Why Older Everett Water Heaters Fail Early</h2></div>
 <p>Homes built before 1970 in Everett's older neighborhoods often still have the original water heater closet sized for a smaller, older-generation tank, which means undersized venting and clearance become real factors when it's time to replace rather than repair a failing unit. Many of these homes also still run galvanized supply lines feeding the heater, and corrosion inside that piping accelerates sediment buildup inside the tank itself.</p>
 <p>Everett's municipal water is soft, at about 12.5 ppm hardness in the City's 2025 water-quality summary, so mineral scale is a smaller factor here than in hard-water regions. Sediment still collects over years of use, though, and a tank that's never been flushed accumulates a layer at the bottom that reduces efficiency and can eventually damage the heating element or burner assembly.</p>

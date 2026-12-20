@@ -34,6 +34,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -127,8 +141,8 @@
 <p class="">Mill Creek was incorporated in 1983 as a planned golf-course community, and its housing stock, including Mill Creek East, The Highlands, and the North Creek area, was built almost entirely from the mid-1970s onward. The Mill Creek Town Center retail district, added in 2004, anchors the newer commercial growth that's continued along the city's main corridors since.</p>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
-<section class="block band-card">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<section class="block band-card" data-dispatch-edge="start" data-dispatch-receive>
 <div class="section-head"><span class="label label-inverse">What This Means</span><h2>Newer Homes, Different Plumbing Priorities</h2></div>
 <p class="band-copy">Because almost the entire city postdates 1975, Mill Creek's plumbing calls skew toward newer-system needs rather than old-pipe replacement: <a href="/tankless-water-heater-service/">tankless water heater service</a>, <a href="/water-heater-repair/">water heater repair</a>, and <a href="/water-filtration-installation/">filtration</a> for chlorine taste, plus standard fixture upgrades.</p>
 <p class="band-copy">This is a genuinely different call profile from Everett's own pre-1970s neighborhoods, and it's why we approach a Mill Creek service call with different default assumptions about likely pipe material and age. A technician arriving expecting galvanized supply lines on a 1985 Mill Creek home would be looking in the wrong place entirely.</p>

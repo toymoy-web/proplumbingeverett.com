@@ -34,6 +34,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -126,8 +140,8 @@
 <p class="">Lake Stevens grew from about 28,000 residents in 2010 to about 35,600 in 2020, and much of that growth is newer construction on modern PEX and PVC plumbing. That newer housing stock doesn't carry the old-pipe risk we see in Everett's pre-1970s neighborhoods, but the lake itself creates a different, real seasonal issue: a genuinely high water table around the shoreline and in low-lying lots near North Cove and the Cavalero Park area.</p>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
-<section class="block band-card">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<section class="block band-card" data-dispatch-edge="start" data-dispatch-receive>
 <div class="section-head"><span class="label label-inverse">Housing</span><h2>New Construction, Old Water Table</h2></div>
 <p class="band-copy">Homes closer to the lakefront, particularly around North Cove, see real <a href="/sump-pump-installation-repair/">sump pump</a> demand tied to groundwater pressure during the wet season, even in houses built within the last 10-15 years. This is a structural water-table issue, not an aging-pipe issue, which is why the fix profile here looks different from Everett's older neighborhoods even though both cities deal with real winter water problems.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/a-sump-pump-installed-in-a-round-basin-in-4eea6a2f5b96.webp" alt="A sump pump installed in a round basin in a basement floor" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>

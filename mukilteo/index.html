@@ -34,6 +34,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -126,8 +140,8 @@
 <p class="">Mukilteo's plumbing calls split cleanly along the city's own geography. Old Town, built up around the 1906 lighthouse before 1950, still runs original galvanized supply lines and clay drain tile in a lot of its waterfront homes. The Harbour Pointe area and the newer subdivisions on the bluff above, developed mostly in the 1970s through 1990s after the Boeing Everett plant opened nearby, are on copper and PVC and see a different, newer-system set of calls.</p>
 </section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
-<section class="block band-card">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+<section class="block band-card" data-dispatch-edge="start" data-dispatch-receive>
 <div class="section-head"><span class="label label-inverse">Local Signature</span><h2>What This Means for Mukilteo Plumbing Calls</h2></div>
 <p class="band-copy">For Old Town addresses, that means <a href="/repiping-whole-home-pipe-replacement/">repiping</a> and <a href="/sewer-line-repair/">sewer line repair</a> come up more often than in the newer parts of the city, since the original pre-1950s infrastructure is now well past its service life. The waterfront location also means basement and crawlspace moisture is a real, recurring concern near Possession Sound, similar to what we see closer to the water in Everett proper.</p>
 <p class="band-copy">Newer bluff-area homes near Harbour Pointe see more calls tied to modern systems reaching their own service-life milestones: water heaters, disposals, and fixture upgrades rather than old-pipe replacement.</p>

@@ -44,6 +44,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -135,8 +149,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p>Everett Pro Plumbing treats basement waterproofing as a diagnosis problem first and a sealing job second. A basement that floods from a failed foundation drain needs a different fix than one flooding because of a cracked wall or an overwhelmed sump pump, and treating the wrong cause wastes money without solving the underlying issue.</p>
 </section>
 <section class="block">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
 <div class="section-head"><span class="label">Local Cause</span>
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:+14258450257">Call (425) 845-0257</a></section>
+
 <h2>Why Everett's Rainy Season Floods Older Basements</h2></div>
 <p>Everett sees roughly seven months of elevated rainfall between October and April, and that rain raises the water table under homes across older neighborhoods faster than aging drainage systems can handle it. Angi's own advisory research on this city confirms the pattern directly: completing plumbing and drainage upgrades before the rainy season measurably reduces basement and crawlspace flood risk for Everett homeowners.</p>
 <p>Homes built before 1970, common around downtown, Bayside, and Riverside, were built with foundation drainage standards that predate current code, and many still rely on the original perimeter drain tile from construction. That tile silts up or collapses over 50-plus years, and once it stops moving water away from the foundation, hydrostatic pressure pushes it straight through basement walls and floor joints instead.</p>
